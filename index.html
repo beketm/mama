@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Файлдарды жүктеу</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .files-list {
+            list-style: none;
+        }
+
+        .file-item {
+            margin-bottom: 15px;
+        }
+
+        .download-link {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            font-size: 1.1em;
+        }
+
+        .download-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .download-icon {
+            margin-right: 15px;
+            font-size: 1.5em;
+        }
+
+        .file-name {
+            flex: 1;
+            word-break: break-word;
+        }
+
+        .file-type {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.85em;
+            margin-left: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+            }
+
+            .download-link {
+                padding: 15px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Оқу материалдары</h1>
+        <ul class="files-list">
+            <li class="file-item">
+                <a href="files/2 топ элементтері ашык сабак.pptx" class="download-link" download>
+                    <span class="download-icon">📥</span>
+                    <span class="file-name">2 топ элементтері ашык сабак</span>
+                    <span class="file-type">PPTX</span>
+                </a>
+            </li>
+            <li class="file-item">
+                <a href="files/2-ТОП ЭЛЕМЕНТТЕР КМЖ.docx" class="download-link" download>
+                    <span class="download-icon">📥</span>
+                    <span class="file-name">2-ТОП ЭЛЕМЕНТТЕР КМЖ</span>
+                    <span class="file-type">DOCX</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
